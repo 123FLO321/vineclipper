@@ -34,9 +34,10 @@ publishMods {
     changelog = providers.environmentVariable("CHANGELOG")
         .orElse("See https://github.com/123FLO321/vineclipper/blob/main/CHANGELOG.md")
 
-    // Stonecraft 1.10.x sets dryRun equal to DO_PUBLISH, inverting its own documented
-    // contract ("DO_PUBLISH=true publishes"). Restore the documented semantics here;
-    // this block runs after Stonecraft's configuration, so the later set wins.
+    // Stonecraft 1.10.x set dryRun equal to DO_PUBLISH, inverting its own documented
+    // contract ("DO_PUBLISH=true publishes"). 1.15.x fixed this; the explicit set is kept
+    // so publishing never depends on the plugin version. This block runs after
+    // Stonecraft's configuration, so the later set wins.
     dryRun = providers.environmentVariable("DO_PUBLISH")
         .getOrElse("false").toBoolean().not()
 
