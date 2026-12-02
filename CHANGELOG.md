@@ -3,6 +3,14 @@
 All notable changes to VineClipper are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/), versions match git tags.
 
+## [1.3.0] - 2026-12-02
+
+### Added
+- Support for Minecraft 26.3 on Fabric and NeoForge.
+
+### Changed
+- Minecraft 26.2 builds now target the stable NeoForge release (26.2.0.95) instead of a beta, and Fabric API 0.161.0.
+
 ## [1.2.0] - 2026-07-18
 
 ### Fixed
